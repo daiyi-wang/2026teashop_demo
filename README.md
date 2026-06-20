@@ -4,7 +4,7 @@
 
 ## 網站
 
-GitHub Pages：部署後補上
+GitHub Pages：https://daiyi-wang.github.io/2026teashop_demo/
 
 ## Google Apps Script
 
