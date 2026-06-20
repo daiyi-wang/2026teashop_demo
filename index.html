@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>春水堂｜班級點餐</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><span class="seal">春</span><strong>春水堂班級點餐</strong></div>
+    <a href="orders.html">查看點餐狀況 →</a>
+  </header>
+  <main>
+    <section class="menu-panel" aria-labelledby="menu-title">
+      <div class="section-title"><p>MENU</p><h1 id="menu-title">今日菜單</h1><span>圖片可橫向捲動查看完整內容</span></div>
+      <div class="menu-scroll"><img src="menu.jpg" alt="春水堂完整菜單"></div>
+    </section>
+
+    <section class="ordering-row">
+      <form id="orderForm" class="order-form">
+        <div class="section-title"><p>ORDER</p><h2>開始點餐</h2><span>選一份喜歡的餐點吧</span></div>
+        <label class="field">姓名<input id="name" name="name" autocomplete="name" required maxlength="30" placeholder="請輸入姓名"></label>
+        <div class="field"><span>分類</span><div id="categories" class="chips"></div></div>
+        <fieldset><legend>餐點</legend><div id="items" class="item-grid"></div></fieldset>
+        <label class="field">規格<select id="variant" name="variant" required></select></label>
+        <label class="field">甜度<select id="sugar" name="sugar"><option>標準糖</option><option>八分糖</option><option>五分糖</option><option>三分糖</option><option>一分糖</option><option>不糖</option></select></label>
+        <label class="field">冰量<select id="ice" name="ice"><option>標準冰</option><option>少冰</option><option>去冰</option><option>熱飲／不適用</option></select></label>
+        <label class="field">備註<textarea id="note" name="note" rows="2" maxlength="100" placeholder="例如：不加蔥（選填）"></textarea></label>
+        <button id="submitBtn" type="submit">送出訂單</button>
+        <p id="message" class="message" role="status"></p>
+      </form>
+
+      <aside class="price-card" aria-live="polite">
+        <p>ESTIMATED TOTAL</p><h2>價格</h2>
+        <div id="selectedSummary" class="summary">尚未選擇餐點</div>
+        <div class="total"><span>合計</span><strong>NT$ <b id="total">0</b></strong></div>
+        <small>價格會依所選規格即時更新，送出時一併記錄。</small>
+      </aside>
+    </section>
+  </main>
+  <footer>春水堂班級點餐 · 2026</footer>
+  <script src="app.js"></script>
+</body>
+</html>
